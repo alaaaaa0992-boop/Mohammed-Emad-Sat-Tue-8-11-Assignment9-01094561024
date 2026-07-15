@@ -1,0 +1,233 @@
+@media (max-width: 1199px) {
+  .main-navbar .container,
+  .main-section .container {
+    width: 90%;
+  }
+
+  .contacts-list {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    min-height: 270px;
+  }
+}
+
+@media (max-width: 991px) {
+  .main-navbar .container,
+  .main-section .container {
+    width: 92%;
+  }
+
+  .nav-content {
+    gap: 18px;
+  }
+
+  .nav-actions {
+    gap: 15px;
+  }
+
+  .brand-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+
+  .brand-box h1 {
+    font-size: 25px;
+  }
+
+  .add-contact-btn {
+    padding: 11px 18px;
+    font-size: 15px;
+  }
+
+  .stats-card {
+    padding: 18px 22px;
+  }
+
+  .stats-icon {
+    width: 54px;
+    height: 54px;
+    font-size: 21px;
+  }
+
+  .stats-card h2 {
+    font-size: 29px;
+  }
+
+  .section-title h2 {
+    font-size: 31px;
+  }
+
+  .side-panels {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .main-navbar .container,
+  .main-section .container {
+    width: 94%;
+  }
+
+  .nav-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .brand-box {
+    justify-content: center;
+  }
+
+  .nav-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .add-contact-btn {
+    width: 100%;
+  }
+
+  .main-section {
+    padding: 30px 0 50px;
+  }
+
+  .section-title {
+    text-align: center;
+  }
+
+  .section-title h2 {
+    font-size: 29px;
+  }
+
+  .section-title p {
+    font-size: 15px;
+  }
+
+  .search-box {
+    height: 54px;
+    padding: 0 17px;
+  }
+
+  .contact-card {
+    min-height: 260px;
+  }
+
+  .contact-avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+  }
+
+  .contact-main-info h3 {
+    font-size: 17px;
+  }
+
+  .contact-line {
+    font-size: 14px;
+  }
+
+  .modal-dialog {
+    max-width: 94%;
+    margin: auto;
+  }
+
+  .modal-body {
+    padding: 24px 22px;
+  }
+}
+
+@media (max-width: 575px) {
+  .brand-box h1 {
+    font-size: 23px;
+  }
+
+  .brand-box p {
+    font-size: 12px;
+  }
+
+  .stats-card {
+    gap: 16px;
+    border-radius: 16px;
+  }
+
+  .stats-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .stats-card h2 {
+    font-size: 27px;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+
+  .contact-card {
+    min-height: auto;
+  }
+
+  .contact-card-middle {
+    min-height: 105px;
+  }
+
+  .contact-card-footer {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .footer-actions-left,
+  .footer-actions-right {
+    justify-content: center;
+  }
+
+  .modal-checks {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .modal-footer {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .save-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-icon-btn,
+  .user-img {
+    display: none;
+  }
+
+  .contact-card-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-main-info h3 {
+    white-space: normal;
+  }
+
+  .contact-line {
+    justify-content: center;
+  }
+
+  .badges-box {
+    justify-content: center;
+  }
+}
